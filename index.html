@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Books animation</title>
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: #fff;
+  }
+  body {
+    display: grid;
+    place-items: center;
+  }
+  .sprite {
+    width: 125px;
+    height: 125px;
+    background: url("sprite.svg") 0 0 / 7375px 125px no-repeat;
+    animation: play 4720ms steps(59) infinite;
+  }
+  @keyframes play {
+    from { background-position: 0 0; }
+    to   { background-position: -7375px 0; }
+  }
+</style>
+</head>
+<body>
+  <div class="sprite"></div>
+</body>
+</html>
